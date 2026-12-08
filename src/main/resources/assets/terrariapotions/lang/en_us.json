@@ -1,0 +1,7 @@
+{
+  "item.terrariapotions.teleportation_potion": "Teleportation Potion",
+  "item.terrariapotions.wormhole_potion": "Wormhole Potion",
+  "itemGroup.terrariapotions": "Terraria Potions",
+  "screen.terrariapotions.wormhole": "Choose a player",
+  "screen.terrariapotions.wormhole.empty": "Nobody else is online"
+}
